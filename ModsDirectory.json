@@ -1,0 +1,19 @@
+{
+    "IndexVersion": 1,
+    "Mods": 
+    [
+        {
+            "Name": "No Turning Back Mod",
+            "ModID": "<guid>",
+            "GitSourceURL": "https://github.com/creator/mod",
+            "Versions": 
+            [
+                {
+                    "Version": "v1.0.0",
+                    "Hash": "<hash>"
+                }
+            ],
+			"Tags": []
+        }
+    ]
+}
