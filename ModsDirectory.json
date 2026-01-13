@@ -3,14 +3,15 @@
     "Mods": 
     [
         {
-            "Name": "No Turning Back Mod",
-            "ModID": "<guid>",
-            "GitSourceURL": "https://github.com/creator/mod",
+            "Name": "No Turning Back",
+            "ModID": "c97e131a-6b72-45ad-8a8f-5847093c26bd",
+			"ShortDescription": "All enemies come from one side, like muse dash!",
+            "GitSourceURL": "https://github.com/streepje8/UNBEATABLE-NoTurningBack",
             "Versions": 
             [
                 {
                     "Version": "v1.0.0",
-                    "Hash": "<hash>"
+                    "Hash": "9142FE48C3BF56CE888FC5D2D0F747E6C92491F8C3437183192950E14D"
                 }
             ],
 			"Tags": []
